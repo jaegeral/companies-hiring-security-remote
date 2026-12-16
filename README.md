@@ -113,6 +113,7 @@ Places to find remote job postings:
 * [remote.co](https://remote.co/)
 * [builtin](https://builtin.com/companies/hiring/remote/type/security-industry-companies)
 * [OkJob](https://okjob.io/)
+* [CyberJobs.cc](https://cyberjobs.cc/remote-cybersecurity-jobs?utm_source=hiring-security-remote)
 
 Other lists
 * [yanirs/established-remote](https://github.com/yanirs/established-remote)
